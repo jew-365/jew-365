@@ -1,0 +1,196 @@
+{
+  "format": 1,
+  "version": 1,
+  "credit": {
+    "he": "הגמרא: תלמוד בבלי, נוסח וילנא, ויקיטקסט, CC BY-SA; רש״י, רשב״ם והמפרש: דפוס וילנא. דרך ספריא",
+    "en": "The Gemara: Talmud Bavli, the Vilna text, Wikisource, CC BY-SA; Rashi, Rashbam and the Mefaresh: the Vilna edition. Via Sefaria"
+  },
+  "gzipBytes": 10128239,
+  "gz": {
+    "Berakhot": {
+      "path": "berakhot.9ab65432.json.gz",
+      "sha256": "9ab654321c7b90fefbfef96369626454ca5a8a5a54ed03ee2a471b3c1e62006e",
+      "bytes": 290253
+    },
+    "Shabbat": {
+      "path": "shabbat.17570b39.json.gz",
+      "sha256": "17570b39f59c46c1a2cac6d4bc0ef337a7f8d219db7d72921944acc361f1d46e",
+      "bytes": 627640
+    },
+    "Eruvin": {
+      "path": "eruvin.b69b2db2.json.gz",
+      "sha256": "b69b2db2115fcfcaa9a7375aa868d6ee738df5a0d49d22863e9c849299ddd617",
+      "bytes": 410258
+    },
+    "Pesachim": {
+      "path": "pesachim.3f544f46.json.gz",
+      "sha256": "3f544f462d9f6b41facf9c35ee911585972ba8fd7d56fd6974f1e45a9e00effa",
+      "bytes": 448193
+    },
+    "Yoma": {
+      "path": "yoma.0782d7ce.json.gz",
+      "sha256": "0782d7cebb7bc53470f68da0c0f30dcda46e2251b16ddf7342ab49e7b86fc750",
+      "bytes": 293355
+    },
+    "Sukkah": {
+      "path": "sukkah.8c2702ab.json.gz",
+      "sha256": "8c2702ab5338e17ad42e7b578dfad33500720637fa3baae84de2dd2c4596629f",
+      "bytes": 209512
+    },
+    "Beitzah": {
+      "path": "beitzah.08ecb618.json.gz",
+      "sha256": "08ecb618d2fa4e7c1b5dbc582db44a55c957e8d10d032ea0b5b9d7d5888d4a8b",
+      "bytes": 157075
+    },
+    "Rosh Hashanah": {
+      "path": "rosh-hashanah.5b3b5765.json.gz",
+      "sha256": "5b3b576599390d608ca880ea74de70bfb1e997b6dfdb2270cc4b019748473a64",
+      "bytes": 117923
+    },
+    "Taanit": {
+      "path": "taanit.1223b94e.json.gz",
+      "sha256": "1223b94ec918ffa4877a52f3e9928a1f4c33c6b0d77ee6fa55949f9a1da3f092",
+      "bytes": 137341
+    },
+    "Megillah": {
+      "path": "megillah.de9fa4c0.json.gz",
+      "sha256": "de9fa4c020009e31b292962a4c604cbfbb4d3d9cc4c5c8a7a5757a283fb38e99",
+      "bytes": 137642
+    },
+    "Moed Katan": {
+      "path": "moed-katan.da22b8c5.json.gz",
+      "sha256": "da22b8c5c0b4089f3a644ab230bfde572b163193174fb4f06c77a8c297120fab",
+      "bytes": 101403
+    },
+    "Chagigah": {
+      "path": "chagigah.562a8bae.json.gz",
+      "sha256": "562a8bae7060d627b3f75d7aff4c916aab04169940225fc5a60bdf2f06947c9f",
+      "bytes": 90865
+    },
+    "Yevamot": {
+      "path": "yevamot.89805ac4.json.gz",
+      "sha256": "89805ac408398c70464874cba6180a50193b746353d1011b91a26e1b867b7a3a",
+      "bytes": 434331
+    },
+    "Ketubot": {
+      "path": "ketubot.e20d7401.json.gz",
+      "sha256": "e20d74011f674ff1132130d5025669b219fafe0577c09c5290a02463f00d9bf5",
+      "bytes": 372184
+    },
+    "Nedarim": {
+      "path": "nedarim.a362bc1e.json.gz",
+      "sha256": "a362bc1edae3aa9fde2558f8f0e8ff6aa53801c7a5cabeb61faeaef328eda6b5",
+      "bytes": 195024
+    },
+    "Nazir": {
+      "path": "nazir.0c38cf4d.json.gz",
+      "sha256": "0c38cf4d331eaafa2a61804e675da045e786b8d95298355d989441d0c2adeb09",
+      "bytes": 173876
+    },
+    "Sotah": {
+      "path": "sotah.dc351dcb.json.gz",
+      "sha256": "dc351dcb3ae8fb92f64ed329c487bd32ce111e6fae5a30d8cf3b8b964bcd9564",
+      "bytes": 213276
+    },
+    "Gittin": {
+      "path": "gittin.508dba66.json.gz",
+      "sha256": "508dba6625c23e84e0d7be1b13f1dfbc7351f3f9252a99e03ef0f03cbacb7003",
+      "bytes": 332751
+    },
+    "Kiddushin": {
+      "path": "kiddushin.aa2c22a6.json.gz",
+      "sha256": "aa2c22a6463c50939fee568fbd62747884101dd66fef7dddc70e693f486056c1",
+      "bytes": 310765
+    },
+    "Bava Kamma": {
+      "path": "bava-kamma.c7bf228e.json.gz",
+      "sha256": "c7bf228e0f108fa8d3a37d06dc4b3ab727e91c84026b9fe5d2761af8f3fe41b0",
+      "bytes": 397585
+    },
+    "Bava Metzia": {
+      "path": "bava-metzia.6960396a.json.gz",
+      "sha256": "6960396aafad99f77f3468d6e174c3bb5d90c1962ba110ea42fe9cc17508ee2d",
+      "bytes": 443384
+    },
+    "Bava Batra": {
+      "path": "bava-batra.8ac6d8c7.json.gz",
+      "sha256": "8ac6d8c70af71641a9b7a14c2d8f7bd5271561c6d4012f8fea7ee3138f394a1c",
+      "bytes": 727366
+    },
+    "Sanhedrin": {
+      "path": "sanhedrin.f8988f55.json.gz",
+      "sha256": "f8988f5517bcd2d93de7f72a82d203a9c97975c9d774f9cad862fa4b23a1fafb",
+      "bytes": 550200
+    },
+    "Makkot": {
+      "path": "makkot.dab4da20.json.gz",
+      "sha256": "dab4da20f40c1267a20bb7a6360d08085cd4671319d6c770654b2b3693826479",
+      "bytes": 89938
+    },
+    "Shevuot": {
+      "path": "shevuot.357da498.json.gz",
+      "sha256": "357da498f6d8d7ef4e0eb0a52d7eb49e8f0145e5c11b943f8620f52234a1b503",
+      "bytes": 162124
+    },
+    "Avodah Zarah": {
+      "path": "avodah-zarah.976ecb72.json.gz",
+      "sha256": "976ecb72d030fdb9f9ccf794d17f9ae43f6d6c35cca87eb96d24fefe0589546b",
+      "bytes": 263896
+    },
+    "Horayot": {
+      "path": "horayot.7d2001dc.json.gz",
+      "sha256": "7d2001dc700f4e764ed556281c9c270724852b5c1e529b3cd42d2df50534623f",
+      "bytes": 61434
+    },
+    "Zevachim": {
+      "path": "zevachim.12e5961b.json.gz",
+      "sha256": "12e5961bab531d95de734faec4055ee05ce1a3e8834d50bbbadfe48b9ec3a4c5",
+      "bytes": 439160
+    },
+    "Menachot": {
+      "path": "menachot.48c58b16.json.gz",
+      "sha256": "48c58b16c312925695391e19694f8b4f7f11297d488f716d58257e007a9ab397",
+      "bytes": 386990
+    },
+    "Chullin": {
+      "path": "chullin.3386eb2e.json.gz",
+      "sha256": "3386eb2e382ada799c73eb788e32d72bae3a56dd53145405fb897b3bb89459ad",
+      "bytes": 561013
+    },
+    "Bekhorot": {
+      "path": "bekhorot.80cd84c5.json.gz",
+      "sha256": "80cd84c5bf3f2a0209d7badfd86bd0f13f75bbd067ce2c26a7f6dc59e036f6af",
+      "bytes": 222462
+    },
+    "Arakhin": {
+      "path": "arakhin.f5571224.json.gz",
+      "sha256": "f5571224aae8c7b2ccd870435938294c12566315061a0c73c683445db2354157",
+      "bytes": 127797
+    },
+    "Temurah": {
+      "path": "temurah.9f24fa77.json.gz",
+      "sha256": "9f24fa779dc50c522fcd0e10d6e10c4491cc3698bddd396e4ab237dd26dfa1dc",
+      "bytes": 131864
+    },
+    "Keritot": {
+      "path": "keritot.74007c34.json.gz",
+      "sha256": "74007c34cee414fe267ad7e00fb19a23fb6bb194b19aae6d54f77549f325050c",
+      "bytes": 123395
+    },
+    "Meilah": {
+      "path": "meilah.ddb8b14f.json.gz",
+      "sha256": "ddb8b14f76f98804daae8a8c2d4ce97563f5b662e98417a323628c8847da54a0",
+      "bytes": 63533
+    },
+    "Tamid": {
+      "path": "tamid.278b5ebf.json.gz",
+      "sha256": "278b5ebf3d204f8559a2ce44f9d5e7461c3ba5e2233436a33a74c83d2730a0bf",
+      "bytes": 51979
+    },
+    "Niddah": {
+      "path": "niddah.22add618.json.gz",
+      "sha256": "22add618ac6db10abc0aa6da268050a3a13a51119d014db2aef5ab139b4f894d",
+      "bytes": 270452
+    }
+  }
+}

@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>יהודי 365 — הורדת האפליקציה</title>
+<meta name="description" content="זמני הלכה לפי המיקום שלך, תזכורות וסידור בחמישה נוסחים. להורדה בחינם, לאנדרואיד ולאייפון.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://jew-365.github.io/jew-365/app/">
+<meta property="og:title" content="יהודי 365: כל מצווה בזמנה">
+<meta property="og:description" content="זמני הלכה לפי המיקום שלך, תזכורות וסידור בחמישה נוסחים. להורדה בחינם, לאנדרואיד ולאייפון.">
+<meta property="og:image" content="https://jew-365.github.io/jew-365/app/banner.jpg">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="500">
+<link rel="icon" href="../favicon.png" sizes="48x48">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../style.css">
+<style>
+main {
+  text-align: center;
+}
+
+img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-bottom: 24px;
+  border-radius: 12px;
+}
+
+.stores {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 24px 0;
+}
+
+.stores a {
+  flex: 1 1 220px;
+  padding: 14px 20px;
+  border-radius: 12px;
+  background: var(--gold);
+  color: var(--on-gold);
+  font-weight: 700;
+  text-decoration: none;
+}
+</style>
+</head>
+<body>
+<main>
+  <img src="banner.jpg" width="1024" height="500" alt="נמאס לך לפספס מצוות?">
+  <h1>יהודי 365</h1>
+  <p class="meta">כל מצווה בזמנה</p>
+  <p>זמני הלכה לפי המיקום שלך, תזכורות וסידור בחמישה נוסחים. בחינם, בלי פרסומות ובלי הרשמה.</p>
+  <div class="stores">
+    <a id="android" href="https://play.google.com/store/apps/details?id=com.jew365.app">לאנדרואיד: Google Play</a>
+    <a id="ios" href="https://apps.apple.com/app/id6825802248">לאייפון: App Store</a>
+  </div>
+  <a href="../">מה יש באפליקציה</a>
+</main>
+<script>
+// A phone goes straight to its own store; a computer stays and chooses. An iPad says it is a Mac.
+const { userAgent, maxTouchPoints } = navigator;
+const store = /Android/.test(userAgent) ? 'android'
+  : /iPhone|iPad|iPod/.test(userAgent) || (/Macintosh/.test(userAgent) && maxTouchPoints > 1) ? 'ios'
+  : null;
+if (store) location.replace(document.getElementById(store).href);
+</script>
+</body>
+</html>
